@@ -1,0 +1,8 @@
+{
+  "name": "sealab-drawing-tools",
+  "displayName": "The Sealab",
+  "version": "1.0.0",
+  "description": "Build cabinet layouts from drawings and make reviewed edits to saved Sealab designs.",
+  "author": { "name": "The Sealab" },
+  "homepage": "https://www.thesealab.com"
+}
