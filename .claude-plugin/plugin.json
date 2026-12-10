@@ -1,8 +1,11 @@
 {
   "name": "sealab-drawing-tools",
   "displayName": "The Sealab",
-  "version": "1.0.0",
-  "description": "Build cabinet layouts from drawings and make reviewed edits to saved Sealab designs.",
+  "version": "1.0.1",
+  "description": "Design cabinets and review edits. With authorization, send order messages and invitations, delete eligible saved records, manage sharing, and submit unpaid orders for checkout on Sealab's website.",
   "author": { "name": "The Sealab" },
-  "homepage": "https://www.thesealab.com"
+  "homepage": "https://www.thesealab.com",
+  "documentationUrl": "https://www.thesealab.com/learning/guides/mcp",
+  "supportUrl": "https://www.thesealab.com/customer-support/contact",
+  "privacyPolicyUrl": "https://www.thesealab.com/the-sealab/legal/privacy"
 }
