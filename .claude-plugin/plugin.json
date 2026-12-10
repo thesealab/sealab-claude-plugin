@@ -1,7 +1,7 @@
 {
   "name": "sealab-drawing-tools",
   "displayName": "The Sealab",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Design cabinets and review edits. With authorization, send order messages and invitations, delete eligible saved records, manage sharing, and submit unpaid orders for checkout on Sealab's website.",
   "author": { "name": "The Sealab" },
   "homepage": "https://www.thesealab.com",
